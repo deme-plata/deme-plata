@@ -1,21 +1,25 @@
 ![Quillon Graph — quantum-resistant distributed systems](docs/images/profile-readme-hero.png)
 
-# Hi, I'm deme-plata
+# Viktor (@viktorakademe)
 
-I work on **quantum-resistant distributed systems** — DAG-BFT consensus, post-quantum cryptography, and the operational scaffolding that makes them actually run in production.
+**Lead Architect of Quillon Graph** (formerly QuantumDAGKnight / Plata)
+
+I'm the lead architect behind [Quillon Graph](https://github.com/deme-plata/q-narwhalknight) — a quantum-resistant blockchain that implements a novel DAG-Knight BFT consensus over a Narwhal mempool, secured by post-quantum primitives (Dilithium-5 + Kyber-1024) and BLAKE3-keyed commitments over a Sparse Merkle Tree balance state.
+
+Mainnet-genesis is live at **[quillon.xyz](https://quillon.xyz)** across 4 production bootstrap nodes.
 
 ## What I'm building
 
-[**Quillon Graph**](https://github.com/deme-plata/q-narwhalknight) ([quillon.xyz](https://quillon.xyz)) — a DAG-Knight + Narwhal blockchain with Dilithium-5 signatures, Kyber-1024 KEM, BLAKE3-keyed commitments, and a Sparse Merkle Tree balance commitment. Mainnet-genesis is live across 4 production bootstrap nodes.
+- **Consensus** — DAG-Knight with VDF-based anchor election and a Bracha-style reliable-broadcast Narwhal layer
+- **Post-quantum cryptography** — Dilithium-5 signatures, Kyber-1024 KEM, BLAKE3-keyed hashing throughout
+- **State commitments** — Sparse Merkle Tree (BalanceRootV2), height-gated activation at block 20,000,000
+- **Anonymity** — Triple-layer: libp2p Noise + Tor circuits + onion services
+- **Bitcoin bridge** — HTLC-based atomic swaps with Bitcoin Knots integration (in audit; v10.9.55 gates the endpoints by default)
+- **Operational hardening** — WireGuard mesh design between bootstrap nodes (v10.9.56)
 
 ## Stack
 
-- **Rust** (workspace with 30+ crates)
-- **libp2p** (gossipsub + Kademlia DHT)
-- **RocksDB** (column-family storage with custom merge operators)
-- **Tor / arti** (dedicated-circuit gossip)
-- **Post-quantum crypto**: pqcrypto, dilithium5, kyber1024
-- **Bitcoin Knots** integration (atomic swaps, HTLC)
+Rust (30+ crate workspace) · libp2p (gossipsub + Kademlia) · RocksDB · arti/Tor · pqcrypto · slint (native wallet) · React (web wallet)
 
 ## Operating philosophy
 
@@ -26,7 +30,8 @@ I work on **quantum-resistant distributed systems** — DAG-BFT consensus, post-
 
 ## Contact
 
-[overdrevetfedmetodologi@proton.me](mailto:overdrevetfedmetodologi@proton.me)
+- **Email**: [overdrevetfedmetodologi@proton.me](mailto:overdrevetfedmetodologi@proton.me)
+- **Handle**: @viktorakademe
 
 ---
 
