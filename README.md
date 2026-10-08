@@ -8,6 +8,15 @@ I'm the lead architect behind [Quillon Graph](https://github.com/deme-plata/q-na
 
 Mainnet-genesis is live at **[quillon.xyz](https://quillon.xyz)** across 4 production bootstrap nodes.
 
+## ⚡ New: ZenTorrent
+
+<a href="https://github.com/deme-plata/zentorrent"><img src="https://raw.githubusercontent.com/deme-plata/zentorrent/master/docs/swarm.gif" alt="ZenTorrent: a BitTorrent swarm rendered in three.js" width="100%"></a>
+
+**[ZenTorrent](https://github.com/deme-plata/zentorrent)**: a fast, ad-free desktop BitTorrent client in Rust (egui + librqbit).
+A faceted sidebar (status · tracker with your ratio per tracker · labels, drag & drop), private-tracker log-in, RSS/Torznab auto-download,
+a lifetime ratio ledger and Ed25519-signed self-updates. Built with [Flux](https://github.com/deme-plata/flux).
+**[Source](https://github.com/deme-plata/zentorrent)** · **[Live 3D swarm](https://deme-plata.github.io/zentorrent/)**
+
 ## What I'm building
 
 - **Consensus** — DAG-Knight with VDF-based anchor election and a Bracha-style reliable-broadcast Narwhal layer
