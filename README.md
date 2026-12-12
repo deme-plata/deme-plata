@@ -1,47 +1,37 @@
-![Quillon Graph — quantum-resistant distributed systems](docs/images/profile-readme-hero.png)
+![Night sky over a glowing network](docs/images/profile-readme-hero.png)
 
 # Viktor (@viktorakademe)
 
-**Lead Architect of Quillon Graph** (formerly QuantumDAGKnight / Plata)
+I build three things that fit together: **Flux**, the build system; **Quillon Graph**, a blockchain that has run since its genesis block; and **SIGIL Graph**, a newer chain built entirely with Flux.
 
-I'm the lead architect behind [Quillon Graph](https://github.com/deme-plata/q-narwhalknight) — a quantum-resistant blockchain that implements a novel DAG-Knight BFT consensus over a Narwhal mempool, secured by post-quantum primitives (Dilithium-5 + Kyber-1024) and BLAKE3-keyed commitments over a Sparse Merkle Tree balance state.
+## ⚡ Flux
 
-Mainnet-genesis is live at **[quillon.xyz](https://quillon.xyz)** across 4 production bootstrap nodes.
+<a href="https://fluxapp.xyz"><img src="https://raw.githubusercontent.com/deme-plata/flux/main/assets/readme/flux-banner.gif" alt="Flux: code, build, verify" width="100%"></a>
 
-## ⚡ New: ZenTorrent
+**[Flux](https://fluxapp.xyz)** is an AI-native build system for Rust. It remembers every piece it has compiled by its content, so unchanged work is reused instead of built again. It gives AI agents MCP tools to build, test and verify, and it compiles itself. Since v0.46.0 it can also tell each build as a short story in plain words, with small pictures.
 
-<a href="https://github.com/deme-plata/zentorrent"><img src="https://raw.githubusercontent.com/deme-plata/zentorrent/master/docs/swarm.gif" alt="ZenTorrent: a BitTorrent swarm rendered in three.js" width="100%"></a>
+Free and open source (MIT / Apache 2.0). **Flux Certified** ($49 a year) keeps every core of a big machine at full speed.
+**[fluxapp.xyz](https://fluxapp.xyz)** · **[Docs](https://fluxapp.xyz/docs.html)** · **[Flux Certified](https://fluxapp.xyz/license.html)** · **[Source](https://github.com/deme-plata/flux)**
 
-**[ZenTorrent](https://github.com/deme-plata/zentorrent)**: a fast, ad-free desktop BitTorrent client in Rust (egui + librqbit).
-A faceted sidebar (status · tracker with your ratio per tracker · labels, drag & drop), private-tracker log-in, RSS/Torznab auto-download,
-a lifetime ratio ledger and Ed25519-signed self-updates. Built with [Flux](https://github.com/deme-plata/flux).
-**[Source](https://github.com/deme-plata/zentorrent)** · **[Live 3D swarm](https://deme-plata.github.io/zentorrent/)**
+## ◆ Quillon Graph
 
-## What I'm building
+**[Quillon Graph](https://quillon.xyz)** is a mined DAG blockchain with its own coin, QUG, running since its genesis block. Around the chain: a web wallet and a desktop wallet, a DEX, mail between wallets, and a connector that lets AI agents use a wallet. Since December 2026 a wallet can lock its payments with a post-quantum key (Dilithium-5).
+**[quillon.xyz](https://quillon.xyz)** · **[Source](https://github.com/deme-plata/q-narwhalknight)**
 
-- **Consensus** — DAG-Knight with VDF-based anchor election and a Bracha-style reliable-broadcast Narwhal layer
-- **Post-quantum cryptography** — Dilithium-5 signatures, Kyber-1024 KEM, BLAKE3-keyed hashing throughout
-- **State commitments** — Sparse Merkle Tree (BalanceRootV2), height-gated activation at block 20,000,000
-- **Anonymity** — Triple-layer: libp2p Noise + Tor circuits + onion services
-- **Bitcoin bridge** — HTLC-based atomic swaps with Bitcoin Knots integration (in audit; v10.9.55 gates the endpoints by default)
-- **Operational hardening** — WireGuard mesh design between bootstrap nodes (v10.9.56)
+## ⬡ SIGIL Graph
 
-## Stack
+**[SIGIL Graph](https://sigilgraph.org)** is a DagKnight chain built with Flux. Payments are private by default, proven with hash-based STARK proofs, and the supply is capped at 21 million. One download, `sigil-top`, is the node, the wallet and the miner; there is an Android wallet too. The test chain runs live today with one machine making blocks. Open block-making is being built, and the open test chain starts in January 2027 at the earliest.
+**[sigilgraph.org](https://sigilgraph.org)** · **[Source](https://github.com/deme-plata/sigilgraph)**
 
-Rust (30+ crate workspace) · libp2p (gossipsub + Kademlia) · RocksDB · arti/Tor · pqcrypto · slint (native wallet) · React (web wallet)
+## How I work
 
-## Operating philosophy
+- Consensus changes ship behind **height gates**, never as flag-day forks
+- Releases are **signed**, and the programs check that signature before they update themselves
+- Every mistake becomes a written rule, so it does not happen twice
 
-- Consensus changes ship behind **height-gated upgrades**, never as flag-day forks
-- Every release runs through a 4000-test mainnet-safety suite before the rolling deploy
-- All commits on production branches are **GPG-signed** with my personal key
-- Mistakes are captured as runbooks (`docs/v10.9.x-*.md`) so we don't repeat them
+Also built with Flux: **[ZenTorrent](https://github.com/deme-plata/zentorrent)** (desktop BitTorrent client) · **[Sentinel](https://github.com/deme-plata/sentinel)** (YARA-X antivirus)
 
 ## Contact
 
 - **Email**: [overdrevetfedmetodologi@proton.me](mailto:overdrevetfedmetodologi@proton.me)
 - **Handle**: @viktorakademe
-
----
-
-*Mainnet running since genesis. v10.9.55 is the current release line.*
